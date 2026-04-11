@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.1.1 — 2026-04-11
+
+**Changed**
+- Expanded `README.md` into a comprehensive long-form guide with framework
+  integration examples (`net/http`, Gin, Echo/Fiber/Chi, AWS Lambda), full
+  API reference, mega events / sub-events guide, Razorpay payment flow,
+  security best practices, FAQ, and cross-links to all seven Vihaya SDKs.
+
+No code changes — this is a documentation-only release.
+
 ## v0.1.0 — 2026-04-08
 
 First public release.
